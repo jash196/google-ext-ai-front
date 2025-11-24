@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font-family: Arial; width: 420px; padding: 24px; background: #f9fafb; color: #1f2937; }
+    h1 { font-size: 22px; margin-bottom: 20px; }
+    form { background: #fff; padding: 20px; border-radius: 8px; display: grid; gap: 14px; }
+    label { font-weight: 600; }
+    input { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 6px; box-sizing: border-box; }
+    button { padding: 10px 16px; background: #4f46e5; color: white; border: none; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #4338ca; }
+    .status { padding: 12px; border-radius: 6px; margin-top: 16px; display: none; }
+    .success { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .error { background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; }
+  </style>
+</head>
+<body>
+  <h1>LocalMatrixAI</h1>
+  <p>Log in to use the AI assistant on http://localhost:3000</p>
+  <form id="login-form">
+    <div><label>Email</label><input id="email" type="email" required></div>
+    <div><label>Password</label><input id="pass" type="password" required></div>
+    <button type="submit">Log In</button>
+    <button type="button" id="logout" style="background:#e5e7eb;color:#1f2937;margin-top:8px;">Log Out</button>
+  </form>
+  <div id="status" class="status"></div>
+  <script src="options.js"></script>
+</body>
+</html>
